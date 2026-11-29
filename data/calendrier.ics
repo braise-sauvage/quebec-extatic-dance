@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//quebec.extatic.dance//Calendrier fusionné//FR
 BEGIN:VEVENT
-SUMMARY:Anatha Fest X Plein Soleil 
-DTSTART:20260807T200000Z
-DTEND:20260809T210000Z
-LOCATION:9860 Boulevard Sainte-Anne\, Sainte-Anne-de-Beaupré\, QC\, G0A 3
- C0\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Bodaishin 
 DTSTART:20260819T230000Z
 DTEND:20260820T021500Z
