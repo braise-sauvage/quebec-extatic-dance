@@ -122,17 +122,6 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Bodaishin 
-DTSTART:20260819T230000Z
-DTEND:20260820T021500Z
-DTSTAMP:20260730T111331Z
-UID:6a66457534825c75ea2abadb@squarespace.com
-GEO:45.52302;-73.55622
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Equinox Edition ∞ Aura Jade 
 DTSTART:20260918T230000Z
 DTEND:20260919T021500Z
