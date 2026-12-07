@@ -111,10 +111,21 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance ∞ Boxing Day\, Un-box Yourself Matty Ryce 
+DTSTART:20261227T000000Z
+DTEND:20261227T033000Z
+DTSTAMP:20261207T155622Z
+UID:6b16d2fd6f41fc6dd51d0666@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Matty Ryce 
 DTSTART:20261205T000000Z
 DTEND:20261205T031500Z
-DTSTAMP:20261122T031800Z
+DTSTAMP:20261207T153837Z
 UID:6af22dc024e1f9331a144624@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -199,34 +210,11 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Special GUEST∞ J.Pool
-DTSTART:20260904T230000Z
-DTEND:20260905T021500Z
-DTSTAMP:20260824T212833Z
-UID:6a7cd2f1575a010b2a662f0c@squarespace.com
-GEO:45.52302;-73.55622
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Little Bang 
 DTSTART:20261107T000000Z
 DTEND:20261107T033000Z
 DTSTAMP:20261101T233212Z
 UID:6ae503380e22af6b4b26ea9c@squarespace.com
-GEO:45.52302;-73.55622
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Live Muscic ∞ Electrojazziness &amp\; Lucie M
- artel 
-DTSTART:20260826T230000Z
-DTEND:20260827T021500Z
-DTSTAMP:20260730T111503Z
-UID:6a6645e2ed575d7137e546d2@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
@@ -302,7 +290,7 @@ BEGIN:VEVENT
 SUMMARY:Melt. ∞ A Kaleidoscope of Sound &amp\; Spirit ∞ Matty Ryce 
 DTSTART:20261207T000000Z
 DTEND:20261207T020000Z
-DTSTAMP:20261119T154933Z
+DTSTAMP:20261207T144141Z
 UID:6afe11f84193ac218e54b49e@squarespace.com
 GEO:45.553734;-73.533643
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -386,6 +374,17 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sauna Rave with Depalma &amp\; Gotta Lago at Joy Wellness 
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+DTSTAMP:20261207T153550Z
+UID:6b16d1b26e3dd55577b53d1b@squarespace.com
+GEO:45.499137;-73.578148
+LOCATION:Joy Wellness Social Club\, 2200 Rue de la Montagne\, Montréal\, 
+ Québec\, H3G\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sauna Rave with Aura Jade &amp\; Gotta Lago at Joy Wellness
 DTSTART:20261115T010000Z
 DTEND:20261115T033000Z
@@ -402,17 +401,6 @@ DTSTART:20261018T000000Z
 DTEND:20261018T023000Z
 DTSTAMP:20261006T142125Z
 UID:6ac502f3d0454a49335991a2@squarespace.com
-GEO:45.499137;-73.578148
-LOCATION:Joy Wellness Social Club\, 2200 Rue de la Montagne\, Montréal\, 
- Québec\, H3G\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sauna Rave ∞ Little Bang &amp\; Gotta Lago
-DTSTART:20260823T000000Z
-DTEND:20260823T023000Z
-DTSTAMP:20260818T165731Z
-UID:6a6902b9e07ba070520600e8@squarespace.com
 GEO:45.499137;-73.578148
 LOCATION:Joy Wellness Social Club\, 2200 Rue de la Montagne\, Montréal\, 
  Québec\, H3G\, Canada

@@ -2,31 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//quebec.extatic.dance//Calendrier fusionné//FR
 BEGIN:VEVENT
-SUMMARY:Sauna Rave ∞ Little Bang &amp\; Gotta Lago
-DTSTART:20260823T000000Z
-DTEND:20260823T023000Z
-LOCATION:Joy Wellness Social Club\, 2200 Rue de la Montagne\, Montréal\, 
- Québec\, H3G\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Live Muscic ∞ Electrojazziness &amp\; Lucie M
- artel 
-DTSTART:20260826T230000Z
-DTEND:20260827T021500Z
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Special GUEST∞ J.Pool
-DTSTART:20260904T230000Z
-DTEND:20260905T021500Z
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Mixwell 
 DTSTART:20260911T230000Z
 DTEND:20260912T021500Z
@@ -317,6 +292,14 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sauna Rave with Depalma &amp\; Gotta Lago at Joy Wellness 
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+LOCATION:Joy Wellness Social Club\, 2200 Rue de la Montagne\, Montréal\, 
+ Québec\, H3G\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ritual Trance Dance
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
@@ -336,6 +319,14 @@ BEGIN:VEVENT
 SUMMARY:Christmas Special ∞ Dance &amp\; Potluck ∞ papaCheetah 
 DTSTART:20261224T230000Z
 DTEND:20261225T030000Z
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance ∞ Boxing Day\, Un-box Yourself Matty Ryce 
+DTSTART:20261227T000000Z
+DTEND:20261227T033000Z
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
 SOURCE:Plein Soleil
