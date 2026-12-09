@@ -221,17 +221,6 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Mixwell 
-DTSTART:20260911T230000Z
-DTEND:20260912T021500Z
-DTSTAMP:20260824T212845Z
-UID:6a8cadea11cbf9001407caf8@squarespace.com
-GEO:45.52302;-73.55622
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Les Sistaz: Fränze &amp\; Regina 
 DTSTART:20261002T230000Z
 DTEND:20261003T021500Z
