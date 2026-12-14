@@ -111,33 +111,11 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Boxing Day\, Un-box Yourself Matty Ryce 
-DTSTART:20261227T000000Z
-DTEND:20261227T033000Z
-DTSTAMP:20261207T155622Z
-UID:6b16d2fd6f41fc6dd51d0666@squarespace.com
-GEO:45.52302;-73.55622
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Matty Ryce 
 DTSTART:20261205T000000Z
 DTEND:20261205T031500Z
 DTSTAMP:20261207T153837Z
 UID:6af22dc024e1f9331a144624@squarespace.com
-GEO:45.52302;-73.55622
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Equinox Edition ∞ Aura Jade 
-DTSTART:20260918T230000Z
-DTEND:20260919T021500Z
-DTSTAMP:20261109T203343Z
-UID:6a8cb0e92844e14a28d620bd@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
@@ -166,22 +144,22 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Christmas Special ∞ Dance &amp\; Potluck ∞ papaCheetah 
-DTSTART:20261224T230000Z
-DTEND:20261225T030000Z
-DTSTAMP:20261109T230604Z
-UID:6af24fbf1a101d34031e446f@squarespace.com
+SUMMARY:Ecstatic Dance ∞ DJ Abeille
+DTSTART:20261128T000000Z
+DTEND:20261128T031500Z
+DTSTAMP:20261102T000313Z
+UID:6ae7d03060501b3a681c07c4@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ DJ Abeille
-DTSTART:20261128T000000Z
-DTEND:20261128T031500Z
-DTSTAMP:20261102T000313Z
-UID:6ae7d03060501b3a681c07c4@squarespace.com
+SUMMARY:Christmas Special ∞ Dance &amp\; Potluck ∞ papaCheetah 
+DTSTART:20261224T230000Z
+DTEND:20261225T030000Z
+DTSTAMP:20261213T174604Z
+UID:6af24fbf1a101d34031e446f@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
@@ -221,6 +199,17 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance ∞ Boxing Day\, Un-box Yourself Matty Ryce 
+DTSTART:20261227T000000Z
+DTEND:20261227T033000Z
+DTSTAMP:20261213T174647Z
+UID:6b16d2fd6f41fc6dd51d0666@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Les Sistaz: Fränze &amp\; Regina 
 DTSTART:20261002T230000Z
 DTEND:20261003T021500Z
@@ -240,17 +229,6 @@ UID:6ae503c0ec17c460fcf03e29@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Feel Rite ∞ Free outdoor Dance! 
-DTSTART:20260920T173000Z
-DTEND:20260920T213000Z
-DTSTAMP:20260917T185917Z
-UID:6aac29fadbbfa63064080fb7@squarespace.com
-GEO:45.504506;-73.529414
-LOCATION:Jardin des Floralies (parc Jean Drapeau)\, 1 Circuit Gilles Ville
- neuve\, Montréal\, Québec\, H3C 1A9\, Canada
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
