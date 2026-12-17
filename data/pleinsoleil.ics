@@ -166,17 +166,6 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Don Mescal 
-DTSTART:20260925T230000Z
-DTEND:20260926T021500Z
-DTSTAMP:20260824T212928Z
-UID:6a8cb483dbc94a1fc6520db1@squarespace.com
-GEO:45.52302;-73.55622
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Dove Raven 
 DTSTART:20261030T230000Z
 DTEND:20261031T021500Z
