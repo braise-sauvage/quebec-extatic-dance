@@ -133,10 +133,10 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Solstice Edition ∞ Aura Jade 
+SUMMARY:Ecstatic Dance ∞ Solstice Edition ∞ Depalma
 DTSTART:20261219T000000Z
 DTEND:20261219T031500Z
-DTSTAMP:20261122T034743Z
+DTSTAMP:20261217T171952Z
 UID:6af22e2724f1de522091a0f2@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -166,6 +166,17 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance ∞ Don Mescal 
+DTSTART:20270109T000000Z
+DTEND:20270109T031500Z
+DTSTAMP:20261217T185120Z
+UID:6b242d3e1fa178495e50b12d@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Dove Raven 
 DTSTART:20261030T230000Z
 DTEND:20261031T021500Z
@@ -177,11 +188,33 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance ∞ Jessie Buck 
+DTSTART:20270130T000000Z
+DTEND:20270130T031500Z
+DTSTAMP:20261217T190221Z
+UID:6b2430da6d4222060d83b082@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Little Bang 
 DTSTART:20261107T000000Z
 DTEND:20261107T033000Z
 DTSTAMP:20261101T233212Z
 UID:6ae503380e22af6b4b26ea9c@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance ∞ Neerav 
+DTSTART:20270123T000000Z
+DTEND:20270123T031500Z
+DTSTAMP:20261217T185749Z
+UID:6b2430111f5066442e1bf9e5@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
@@ -200,9 +233,20 @@ SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Les Sistaz: Fränze &amp\; Regina 
+DTSTART:20270116T000000Z
+DTEND:20270116T031500Z
+DTSTAMP:20261217T185038Z
+UID:6b242e330364f150125f8caa@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance ∞ Les Sistaz: Fränze &amp\; Regina 
 DTSTART:20261002T230000Z
 DTEND:20261003T021500Z
-DTSTAMP:20260930T175611Z
+DTSTAMP:20261217T184715Z
 UID:6aac292a96119979891eeef3@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -294,6 +338,17 @@ UID:6abff1f4153dae3794260ce1@squarespace.com
 GEO:45.553734;-73.533643
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montréal\, Québec\, H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Première Harmonie ∞ Kora\, Bodashin &amp\; ra*faelle
+DTSTART:20270102T203000Z
+DTEND:20270103T033000Z
+DTSTAMP:20261217T173744Z
+UID:6b2419ce858bc6545eadeb29@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
