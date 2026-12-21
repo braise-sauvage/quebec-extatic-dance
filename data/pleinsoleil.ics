@@ -13,16 +13,6 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AWAKEN MONTREAL 
-DTSTART:20260926T180000Z
-DTEND:20260927T034500Z
-DTSTAMP:20260917T175714Z
-UID:6a664ab757d2392c9dc24349@squarespace.com
-GEO:45.52302;-73.55622
-LOCATION:Théatre Paradoxe
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Breathe. ∞ Somatic Breathwork CEREMONY ∞ Matty Ryce 
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
@@ -158,7 +148,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Special ∞ Dance &amp\; Potluck ∞ papaCheetah 
 DTSTART:20261224T230000Z
 DTEND:20261225T030000Z
-DTSTAMP:20261214T193132Z
+DTSTAMP:20261220T210853Z
 UID:6af24fbf1a101d34031e446f@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -169,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Don Mescal 
 DTSTART:20270109T000000Z
 DTEND:20270109T031500Z
-DTSTAMP:20261217T185120Z
+DTSTAMP:20261220T210928Z
 UID:6b242d3e1fa178495e50b12d@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -191,7 +181,7 @@ BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Jessie Buck 
 DTSTART:20270130T000000Z
 DTEND:20270130T031500Z
-DTSTAMP:20261217T190221Z
+DTSTAMP:20261220T210956Z
 UID:6b2430da6d4222060d83b082@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -213,7 +203,7 @@ BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Neerav 
 DTSTART:20270123T000000Z
 DTEND:20270123T031500Z
-DTSTAMP:20261217T185749Z
+DTSTAMP:20261220T210949Z
 UID:6b2430111f5066442e1bf9e5@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -221,10 +211,10 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Boxing Day\, Un-box Yourself Matty Ryce 
+SUMMARY:Ecstatic Dance ∞ Boxing Day Edition ∞ Matty Ryce
 DTSTART:20261227T000000Z
 DTEND:20261227T033000Z
-DTSTAMP:20261214T193233Z
+DTSTAMP:20261220T210906Z
 UID:6b16d2fd6f41fc6dd51d0666@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -235,7 +225,7 @@ BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Les Sistaz: Fränze &amp\; Regina 
 DTSTART:20270116T000000Z
 DTEND:20270116T031500Z
-DTSTAMP:20261217T185038Z
+DTSTAMP:20261220T210942Z
 UID:6b242e330364f150125f8caa@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -309,6 +299,16 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Mose in MONTREAL 
+DTSTART:20270206T233000Z
+DTEND:20270207T040000Z
+DTSTAMP:20261220T171314Z
+UID:6b16d27ccf738e750b7769de@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Théatre Paradoxe
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Family dance by Multi Culti 
 DTSTART:20261010T190000Z
 DTEND:20261011T030000Z
@@ -341,10 +341,10 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Première Harmonie ∞ Kora\, Bodashin &amp\; ra*faelle
+SUMMARY:Première Harmonie ∞ Kora\, Bodaishin and Ra*faelle
 DTSTART:20270102T203000Z
 DTEND:20270103T033000Z
-DTSTAMP:20261217T173744Z
+DTSTAMP:20261220T210920Z
 UID:6b2419ce858bc6545eadeb29@squarespace.com
 GEO:45.52302;-73.55622
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -415,6 +415,17 @@ UID:6ac502f3d0454a49335991a2@squarespace.com
 GEO:45.499137;-73.578148
 LOCATION:Joy Wellness Social Club\, 2200 Rue de la Montagne\, Montréal\, 
  Québec\, H3G\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Mellow Sunday Club ∞ Thomas Carbou &amp\; Marianne Derycke
+DTSTART:20270131T200000Z
+DTEND:20270131T233000Z
+DTSTAMP:20261220T225349Z
+UID:6b285949adc40d199b0c7a14@squarespace.com
+GEO:45.52302;-73.55622
+LOCATION:Plein Soleil Montreal\, address sent with the confirmation email 
+ (Village\, close metro Berri Uquam)\, Montreal\, Canada
 SOURCE:Plein Soleil
 END:VEVENT
 END:VCALENDAR

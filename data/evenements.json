@@ -1,14 +1,5 @@
 [
   {
-    "titre": "AWAKEN MONTREAL ",
-    "debut": "2026-09-26T18:00:00+00:00",
-    "fin": "2026-09-27T03:45:00+00:00",
-    "lieu": "Théatre Paradoxe",
-    "description": "",
-    "source": "Plein Soleil",
-    "lien": null
-  },
-  {
     "titre": "Ecstatic Dance ∞ Les Sistaz: Fränze &amp; Regina ",
     "debut": "2026-10-02T23:00:00+00:00",
     "fin": "2026-10-03T02:15:00+00:00",
@@ -315,7 +306,7 @@
     "lien": null
   },
   {
-    "titre": "Ecstatic Dance ∞ Boxing Day, Un-box Yourself Matty Ryce ",
+    "titre": "Ecstatic Dance ∞ Boxing Day Edition ∞ Matty Ryce",
     "debut": "2026-12-27T00:00:00+00:00",
     "fin": "2026-12-27T03:30:00+00:00",
     "lieu": "Plein Soleil, Exact address sent in the booking confirmation email, Montreal H2L 3J3, Canada",
@@ -324,7 +315,7 @@
     "lien": null
   },
   {
-    "titre": "Première Harmonie ∞ Kora, Bodashin &amp; ra*faelle",
+    "titre": "Première Harmonie ∞ Kora, Bodaishin and Ra*faelle",
     "debut": "2027-01-02T20:30:00+00:00",
     "fin": "2027-01-03T03:30:00+00:00",
     "lieu": "Plein Soleil, Exact address sent in the booking confirmation email, Montreal H2L 3J3, Canada",
@@ -364,6 +355,24 @@
     "debut": "2027-01-30T00:00:00+00:00",
     "fin": "2027-01-30T03:15:00+00:00",
     "lieu": "Plein Soleil, Exact address sent in the booking confirmation email, Montreal H2L 3J3, Canada",
+    "description": "",
+    "source": "Plein Soleil",
+    "lien": null
+  },
+  {
+    "titre": "The Mellow Sunday Club ∞ Thomas Carbou &amp; Marianne Derycke",
+    "debut": "2027-01-31T20:00:00+00:00",
+    "fin": "2027-01-31T23:30:00+00:00",
+    "lieu": "Plein Soleil Montreal, address sent with the confirmation email (Village, close metro Berri Uquam), Montreal, Canada",
+    "description": "",
+    "source": "Plein Soleil",
+    "lien": null
+  },
+  {
+    "titre": "Mose in MONTREAL ",
+    "debut": "2027-02-06T23:30:00+00:00",
+    "fin": "2027-02-07T04:00:00+00:00",
+    "lieu": "Théatre Paradoxe",
     "description": "",
     "source": "Plein Soleil",
     "lien": null

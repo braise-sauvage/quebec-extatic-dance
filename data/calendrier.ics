@@ -2,13 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//quebec.extatic.dance//Calendrier fusionné//FR
 BEGIN:VEVENT
-SUMMARY:AWAKEN MONTREAL 
-DTSTART:20260926T180000Z
-DTEND:20260927T034500Z
-LOCATION:Théatre Paradoxe
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Les Sistaz: Fränze &amp\; Regina 
 DTSTART:20261002T230000Z
 DTEND:20261003T021500Z
@@ -292,7 +285,7 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Boxing Day\, Un-box Yourself Matty Ryce 
+SUMMARY:Ecstatic Dance ∞ Boxing Day Edition ∞ Matty Ryce
 DTSTART:20261227T000000Z
 DTEND:20261227T033000Z
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -300,7 +293,7 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Première Harmonie ∞ Kora\, Bodashin &amp\; ra*faelle
+SUMMARY:Première Harmonie ∞ Kora\, Bodaishin and Ra*faelle
 DTSTART:20270102T203000Z
 DTEND:20270103T033000Z
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
@@ -337,6 +330,21 @@ DTSTART:20270130T000000Z
 DTEND:20270130T031500Z
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Mellow Sunday Club ∞ Thomas Carbou &amp\; Marianne Derycke
+DTSTART:20270131T200000Z
+DTEND:20270131T233000Z
+LOCATION:Plein Soleil Montreal\, address sent with the confirmation email 
+ (Village\, close metro Berri Uquam)\, Montreal\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mose in MONTREAL 
+DTSTART:20270206T233000Z
+DTEND:20270207T040000Z
+LOCATION:Théatre Paradoxe
 SOURCE:Plein Soleil
 END:VEVENT
 END:VCALENDAR
