@@ -385,17 +385,6 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sauna Rave with Depalma &amp\; Gotta Lago at Joy Wellness 
-DTSTART:20261213T010000Z
-DTEND:20261213T040000Z
-DTSTAMP:20261207T153550Z
-UID:6b16d1b26e3dd55577b53d1b@squarespace.com
-GEO:45.499137;-73.578148
-LOCATION:Joy Wellness Social Club\, 2200 Rue de la Montagne\, Montréal\, 
- Québec\, H3G\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sauna Rave with Aura Jade &amp\; Gotta Lago at Joy Wellness
 DTSTART:20261115T010000Z
 DTEND:20261115T033000Z
