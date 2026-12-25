@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//quebec.extatic.dance//Calendrier fusionné//FR
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance ∞ Les Sistaz: Fränze &amp\; Regina 
-DTSTART:20261002T230000Z
-DTEND:20261003T021500Z
-LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
- il\, Montreal H2L 3J3\, Canada
-SOURCE:Plein Soleil
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Meraki Souls Connexion #1 — DJ Airon — Airon
 DTSTART;TZID=America/Toronto:20261005T170000
 DTEND;TZID=America/Toronto:20261005T220000
@@ -245,11 +237,27 @@ LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance ∞ Don Mescal (test page)
+DTSTART:20261209T000000Z
+DTEND:20261209T031500Z
+LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
+ il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ecstatic Dance ∞ Mia Lafontaine
 DTSTART:20261212T000000Z
 DTEND:20261212T031500Z
 LOCATION:Plein Soleil\, Exact address sent in the booking confirmation ema
  il\, Montreal H2L 3J3\, Canada
+SOURCE:Plein Soleil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sauna Rave with Depalma &amp\; Gotta Lago at Joy Wellness 
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+LOCATION:Joy Wellness Social Club\, 2200 Rue de la Montagne\, Montréal\, 
+ Québec\, H3G\, Canada
 SOURCE:Plein Soleil
 END:VEVENT
 BEGIN:VEVENT

@@ -1,14 +1,5 @@
 [
   {
-    "titre": "Ecstatic Dance ∞ Les Sistaz: Fränze &amp; Regina ",
-    "debut": "2026-10-02T23:00:00+00:00",
-    "fin": "2026-10-03T02:15:00+00:00",
-    "lieu": "Plein Soleil, Exact address sent in the booking confirmation email, Montreal H2L 3J3, Canada",
-    "description": "",
-    "source": "Plein Soleil",
-    "lien": null
-  },
-  {
     "titre": "Meraki Souls Connexion #1 — DJ Airon — Airon",
     "debut": "2026-10-05T17:00:00-04:00",
     "fin": "2026-10-05T22:00:00-04:00",
@@ -261,10 +252,28 @@
     "lien": null
   },
   {
+    "titre": "Ecstatic Dance ∞ Don Mescal (test page)",
+    "debut": "2026-12-09T00:00:00+00:00",
+    "fin": "2026-12-09T03:15:00+00:00",
+    "lieu": "Plein Soleil, Exact address sent in the booking confirmation email, Montreal H2L 3J3, Canada",
+    "description": "",
+    "source": "Plein Soleil",
+    "lien": null
+  },
+  {
     "titre": "Ecstatic Dance ∞ Mia Lafontaine",
     "debut": "2026-12-12T00:00:00+00:00",
     "fin": "2026-12-12T03:15:00+00:00",
     "lieu": "Plein Soleil, Exact address sent in the booking confirmation email, Montreal H2L 3J3, Canada",
+    "description": "",
+    "source": "Plein Soleil",
+    "lien": null
+  },
+  {
+    "titre": "Sauna Rave with Depalma &amp; Gotta Lago at Joy Wellness ",
+    "debut": "2026-12-13T01:00:00+00:00",
+    "fin": "2026-12-13T04:00:00+00:00",
+    "lieu": "Joy Wellness Social Club, 2200 Rue de la Montagne, Montréal, Québec, H3G, Canada",
     "description": "",
     "source": "Plein Soleil",
     "lien": null
